@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/<user>/myapp/internal/app/handlers"
-	"github.com/<user>/myapp/utils"
+	"github.com/heavyground/myapp/internal/app/handlers"
+	"github.com/heavyground/myapp/utils"
 )
 
 func withRequestID(next http.Handler) http.Handler {
